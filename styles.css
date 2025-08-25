@@ -1,0 +1,94 @@
+.body{
+    font-family: Arial sans-serif;
+    line-height: 1.5;
+    background: lightgray;
+    color: darkgray;
+}
+
+.header{
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-bottom: 1px solid lightgray;
+    word-spacing: 8px;
+}
+
+header img{
+    max-width: 100px;
+    height: auto;
+    border-radius: 6;
+}
+#header h1{
+    font-size: 24px;
+}
+.nav a{
+    margin: 0 10px;
+    text-decoration: none;
+    color: darkgray;
+}
+
+
+
+.hero{
+    text-align: center;
+    padding: 60px 20px;
+    background: lightgray;
+}
+
+.hero h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.hero button{
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.services{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.services h3{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.sevices{
+    margin-bottom: 20px;
+}
+
+.services h4{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+#about{
+    padding: 40px 20px;
+    text-align: center;
+    background: white;
+}
+
+.about h3{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.about button{
+    background: orange;
+    color: white;
+    padding: 2opx;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.footer {
+    text-align: center;
+    background: darkgray;
+    color: white;
+    padding: 20px;
+}
